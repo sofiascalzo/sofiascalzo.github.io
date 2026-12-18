@@ -1,3 +1,6 @@
+---
+title: "Post-Quantum PCS: FRI Protocol"
+---
 
 *My bachelor's thesis in Computer Science at the University of Pisa (A.Y. 2025/2026), supervised by **Prof. Anna Bernasconi** (University of Pisa) and **Dott. Giorgio Dell'Immagine** (zkSecurity). The topic is a transparent, hash-based **polynomial commitment scheme built on the FRI protocol**: what it is, where it sits among the other commitment schemes, how it works, and why it's sound.*
 
