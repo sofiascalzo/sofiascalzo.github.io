@@ -1,6 +1,6 @@
 
-**Category:** Crypto / Reverse Engineering
-**Difficulty:** Hard
+**Category:** Crypto
+**Difficulty:** Medium
 **Solves:** 0
 **Author:** Me
 **Flag:** `unipi{Crypt0_0_r3v?BOTH}`
