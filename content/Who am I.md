@@ -2,14 +2,17 @@
 # Hi, I'm Sofia 👋
 
 CS student @ University of Pisa, CTF player
+
+*Interested in applied cryptography, ZK proof systems and reverse engineering.*
+
 -  **Team:** [Fibonhack](https://fibonhack.it/)
 -  **Focus:** rev, crypto
 
-I spend my time breaking things as binaries, cryptosystems
+I spend my time breaking things (binaries, cryptosystems)
 and occasionally putting them back together in writeups.
 
-Past experience for fun:
-CTF instructor **·** Intern @ **Huawei** '25  **·**  Intern @ **Meta** '26  **·**  Intern @ **Meta** '27
+Experience:
+CTF instructor **·** Intern @ **Huawei** '25 **·** Intern @ **Meta** '26 **·** Incoming @ **Meta** '27
 
 --- 
 
@@ -17,10 +20,10 @@ CTF instructor **·** Intern @ **Huawei** '25  **·**  Intern @ **Meta** '26  **
 
 When I'm not staring at a disassembler I'm usually outside.
 
-- 🏃 **Running** sunset chaser
-- 🚵 **Mountain biking**  the views of Tuscan hills  are worth every uphill
-- 🥾 **Hiking**  mountains fix most problems
-- 🤿 **Diving**  in the night is even better
+- 🏃 **Running**: sunset chaser
+- 🚵 **Mountain biking**: the views of the Tuscan hills are worth every uphill
+- 🥾 **Hiking**: mountains fix most problems
+- 🤿 **Diving**: even better at night
 
 ---
 

@@ -1,4 +1,11 @@
+**Category:** Reverse Engineering
+**Difficulty:** Hard
+**Author:** Me
 
+## Tags
+#rev #arm #unicorn #trustzone #exploitation
+
+---
 
 ## Architecture Overview
 
